@@ -48,6 +48,8 @@ invscode .                        # Open current workspace (restores previous se
 invscode src/main.rs              # Open a file
 invscode src/main.rs:42:10        # Open file directly at line 42, column 10
 git diff | invscode -             # Open piped stdin output in a new buffer
+invscode --key-check              # Interactive terminal shortcut tester
+invscode --key-report             # Print terminal shortcut compatibility matrix
 invscode --help                   # Show all CLI options
 ```
 
@@ -64,14 +66,14 @@ invscode --help                   # Show all CLI options
 
 ### Navigation, Search & Workspace
 - Collapsible `.gitignore`-aware File Explorer (`Ctrl+B`) with file/folder creation, rename, delete, and mouse drag-resize.
-- Fuzzy Quick Open (`Ctrl+P`, with `>` commands, `:` line, `@` file symbols, `#` workspace symbols), Command Palette (`Ctrl+Shift+P` / `F1`), and Recent Folders (`Ctrl+R`) with session persistence.
+- Fuzzy Quick Open (`Ctrl+P`, with `>` commands, `:` line, `@` file symbols, `#` workspace symbols), Command Palette (`Ctrl+K Ctrl+K`, `Ctrl+Shift+P`, `2× Ctrl+P`, or `F1`), **VS Code-style `Ctrl+K` Chords with live Which-Key popup** (`Ctrl+K o` Open Folder, `Ctrl+K c` Comment, `Ctrl+K g …` Git menu, etc.), and Recent Folders (`Ctrl+R`) with session persistence.
 - In-file Find & Replace (`Ctrl+F` / `Ctrl+H`) and asynchronous **Find & Replace in Files** (`Ctrl+Shift+F` / `Ctrl+Shift+H`) with Case/Whole-Word/Regex toggles, glob filters (`*.rs, !tests/`), live inline diff preview, and 2-step confirmation.
 - Split panes (`Ctrl+\` / `Alt+H`, drag-resizable), Breadcrumbs bar, Overview Scrollbar with cursor/find/git markers, Render Whitespace (`·`/`→`), column rulers (`80`/`120`), indent guides, Word Wrap (`Alt+Z`), clickable `Spaces`/`Tabs` & `LF`/`CRLF` status indicators, *Reopen Closed Tab* (`Ctrl+Shift+T`), and *Close Other Tabs*.
 
 ### Syntax, Folding & Lightweight Intelligence (No LSP)
 - Viewport-based Tree-sitter syntax highlighting for **Rust, JavaScript, TypeScript, TSX, Python, Go, JSON, TOML, Bash/Shell, HTML, and CSS** — plus Markdown, YAML, and dotfiles/configs (`.gitignore`, `.env`, `.ini`).
 - Code folding via Tree-sitter AST, indentation, Markdown sections, and import blocks (`▾`/`▸` gutter icons, click to toggle).
-- Fast LSP-free navigation & completion: **Go to Definition** (`F12` / `Ctrl+Click`), **Find All References** (`Shift+F12`), **Document Outline** (`Alt+O`), **Workspace Symbols** (`Ctrl+T`), **Jump History** (`Alt+-` / `Alt+=`), and lightweight autocomplete (buffer words, AST/workspace symbols & keywords).
+- Fast LSP-free navigation & completion: **Go to Definition** (`F12` / `Ctrl+Click`), **Find All References** (`Shift+F12`), **Document Outline** (`Alt+O`), **Workspace Symbols** (`Ctrl+T`), **Jump History** (`Alt+-` / `Alt+=`), and context-aware autocomplete (buffer words, AST/workspace symbols, keywords, plus HTML/CSS/JSX/TSX tags, attributes, properties & values).
 
 ### Git Integration
 - Current branch in the status bar, file status badges (`M`/`A`/`U`/`D`) in the File Explorer, and live diff gutter (`▎`/`▾`) against `HEAD`.
@@ -90,7 +92,8 @@ invscode --help                   # Show all CLI options
 
 | Action | Shortcut |
 |---|---|
-| Command Palette | `Ctrl+Shift+P` or `F1` |
+| Chord Menu (Live Which-Key Popup) | `Ctrl+K` *(e.g. `Ctrl+K o` Open Folder, `Ctrl+K c` Comment, `Ctrl+K g …` Git)* |
+| Command Palette | `Ctrl+K Ctrl+K`, `Ctrl+Shift+P`, `2× Ctrl+P`, or `F1` |
 | Quick Open (Files / `>` / `:` / `@` / `#`) | `Ctrl+P` |
 | Open File / Open Folder / Recent Folders | `Ctrl+O` / `Ctrl+Shift+O` / `Ctrl+R` |
 | Save / Save As / Save All | `Ctrl+S` / `Ctrl+Shift+S` / `Ctrl+Alt+S` |
@@ -99,7 +102,7 @@ invscode --help                   # Show all CLI options
 | Toggle / Focus File Explorer | `Ctrl+B` / `Ctrl+Shift+E` |
 | Split Right / Split Down / Close Split / Switch Pane | `Ctrl+\` (`Alt+V`) / `Alt+H` / `Alt+X` / `F6` |
 | Color Theme Picker (Live Preview) | `Alt+T` |
-| Context Menu (Explorer, Editor & Tabs) | Right-Click, `Ctrl+L`, `Alt+M`, or `Shift+F10` |
+| Context Menu (Explorer, Editor & Tabs) | Right-Click, `Alt+M`, or `Shift+F10` |
 | Quit | `Ctrl+Q` |
 
 ### Navigation, Search & Git
@@ -126,9 +129,11 @@ invscode --help                   # Show all CLI options
 | Format Document | `Shift+Alt+F` |
 | Toggle Line Comment | `Ctrl+/` (`Ctrl+_`) |
 | Move / Duplicate / Delete Line | `Alt+Up/Down` / `Shift+Alt+Down` / `Ctrl+Shift+K` |
+| Expand Line Selection | `Ctrl+L` (press repeatedly to add lines) |
+| Selection Mode (Mark — Arrows Select) | `Ctrl+K Space` (works with plain arrows in normal & `ColSel` mode; auto-exits on Copy/Cut/Edit/`Esc`) |
 | Add Next / Select All Occurrences | `Ctrl+D` / `Ctrl+Shift+L` |
 | Add Cursor Above / Below / Mouse | `Ctrl+Alt+Up/Down` / `Alt+Click` (`Esc` to reset) |
-| Column / Box Selection | `Shift+Alt+Drag` or `Ctrl+Shift+Alt+Arrows` |
+| Column / Box Selection | `Shift+Alt+Drag`, `Ctrl+Shift+Alt+Arrows`, or `Ctrl+K m` + `Ctrl+K Space` + plain arrows |
 | Fold / Unfold / Toggle Fold | `Ctrl+Shift+[` (`Alt+{`) / `Ctrl+Shift+]` (`Alt+}`) / `Ctrl+Alt+F` |
 | Toggle Word Wrap | `Alt+Z` |
 
@@ -138,7 +143,7 @@ invscode --help                   # Show all CLI options
 
 `invscode` works out of the box with no configuration file and automatically honors project **`.editorconfig`** files (`indent_style`, `indent_size`, `tab_width`, `end_of_line`, `trim_trailing_whitespace`).
 
-To customize user settings, open the Command Palette (`F1`) and run **`Preferences: Open User Settings (config.toml)`** — this creates `~/.config/invscode/config.toml` if needed and **reloads changes live** whenever you save:
+To customize user settings, open the Command Palette (`Ctrl+K Ctrl+K` / `F1`) and run **`Preferences: Open User Settings (config.toml)`** — this creates `~/.config/invscode/config.toml` if needed and **reloads changes live** whenever you save:
 
 ```toml
 # Color theme: "dark-plus", "one-dark", "nord", "light-plus"
@@ -165,6 +170,10 @@ highlight_occurrences = true
 git_blame = true
 # Pause syntax/folding/diff for files >= N MiB (0 disables)
 large_file_mb = 2
+
+# Workspace & file discovery
+respect_gitignore = true
+exclude = []
 
 # Terminal colors: "auto", "truecolor", "256", "16", "none"
 color_mode = "auto"

@@ -4,6 +4,19 @@ All notable changes to **invscode** are documented in this file.
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-13
+
+### Added
+- **Context-Aware Web Autocomplete (HTML, CSS, JSX/TSX):** LSP-free context-aware completions for HTML/JSX tags (including unclosed closing tags), attributes & attribute values, CSS properties & values, embedded `<style>`/`<script>` blocks, hyphenated prefixes (`aria-*`, `data-*`, CSS properties), and automatic triggers on `<`, `/`, `"`, `'`, and `-`.
+- **VS Code-Style `Ctrl+K` Chords with Live Which-Key Popup:** Pressing `Ctrl+K` opens a localized (EN/DE), theme-aware Which-Key popup above the status bar offering clean VS Code-style 2-key chords (accepting both plain and Ctrl-held follow-up keys) that work in every terminal regardless of Kitty protocol support or keyboard layout — including `Ctrl+K Ctrl+K` (Command Palette), `Ctrl+K o` (Open Folder), `Ctrl+K c` (Toggle Comment), `Ctrl+K s`/`a` (Save As / Save All), `Ctrl+K f` (Format), `Ctrl+K t` (Theme Picker), `Ctrl+K 0`/`j`/`1`/`2`/`3` (Folding), `Ctrl+K ←/→` (Tabs), `Ctrl+K ↑/↓` (Move Line), `Ctrl+K m` (`ColSel` mode), and a `Ctrl+K g …` Git submenu (`g`/`d`/`n`/`p`/`r`/`b`).
+- **Selection Mode (`Ctrl+K Space`) & VS Code Expand Line Selection (`Ctrl+L`):** Added a Selection Anchor mode (`SELECT` badge in status bar) so plain arrow/word/Home/End/Page keys extend selections — including rectangular `ColSel` boxes — even in terminals like macOS Terminal.app that intercept `Shift+Up`/`Shift+Down`, auto-exiting cleanly on Copy, Cut, Edit, tab switch, click, or `Esc`. Remapped `Ctrl+L` to VS Code-standard *Expand Line Selection* (Context Menu remains on Right-Click, `Alt+M`, and `Shift+F10`).
+- **Unified `.gitignore` & Workspace Exclude Rules:** File Explorer, Quick Open, Find/Replace in Files, and Workspace Symbols now share a single walker that respects `.gitignore`/`.ignore` even outside Git repositories, supports user-configured `respect_gitignore` and `exclude` globs in `config.toml` (with live reload), and provides a Command Palette toggle (*Files: Toggle Respect .gitignore*).
+- **Quick Open & Command Palette Ergonomics:** Added `2× Ctrl+P` (and `Ctrl+K Ctrl+K`) as universal Command Palette triggers, plus seamless switching between Quick Open and Command Palette.
+- **Terminal Shortcut Diagnostics (`--key-check` & `--key-report`):** Added an interactive live terminal key tester (`invscode --key-check` with Guided Checklist + Free Key Inspector) and a static terminal compatibility matrix (`invscode --key-report`).
+
+### Fixed
+- **macOS Terminal.app Key Encodings:** Native macOS Terminal.app sequences now work directly without custom shortcuts: `Ctrl+Shift+E` (Focus File Explorer via `0x05`/`Ctrl+E`), `Option+Left`/`Option+Right` (`Alt+b`/`Alt+f`), `Shift+F12` (`F17`), and `Shift+F10` (`F15`).
+
 ## [0.2.0] - 2026-12-12
 
 ### Added
