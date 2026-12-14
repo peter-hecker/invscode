@@ -4,6 +4,16 @@ All notable changes to **invscode** are documented in this file.
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-14
+
+### Added
+- **Integrated Multi-Tab PTY Terminal Panel:** Added a persistent, collapsible bottom terminal panel (`Ctrl+J`, `Ctrl+\``, `Ctrl+K ; …`, or clickable `>_` status bar badge) running `$SHELL` directly in the workspace root with multiple terminal tabs (`+` button, `Ctrl+Shift+\``, middle-click / `×` close, `Ctrl+PageUp/PageDown` tab switching), vertical mouse drag-resize, maximize/restore (`▲`/`▼`), mouse-wheel & `Shift+PageUp/PageDown` scrollback (5,000 lines), drag-to-select & copy (`Ctrl+Shift+C` / right-click context menu), bracketed paste, exit-status footer (`Enter` to restart), `F6` pane/terminal focus cycling, automatic color adaptation (TrueColor / 256 / 16 / monochrome), and `config.toml` options (`terminal_shell`, `terminal_scrollback`, `terminal_height_percent`).
+- **Workspace Lifecycle & Git Clone:** Launching with no folder argument now starts cleanly without an open workspace folder (avoiding accidental `$HOME` indexing), with an empty Explorer offering clickable and keyboard-navigable *Open Folder*, *Open Recent*, and *Clone Repository* buttons, plus an async two-step *Git: Clone Repository* workflow and *File: Close Folder* (`Ctrl+K q`) with dirty-tab protection.
+- **Top Header Bar & Configurable Explorer Side:** Added a dedicated top header bar displaying the workspace folder name and Git branch, and placed the Explorer sidebar on the right by default with a `sidebar_position` config option and Command Palette toggle (*View: Toggle Explorer Position*).
+
+### Fixed
+- **Light+ Contrast, Breadcrumbs & Plain-Text Completion:** Improved Light+ selected-row contrast in Command Palette and list overlays, omitted duplicate filenames from breadcrumbs (hiding the bar when empty), and disabled autocomplete suggestions for unknown plain-text files.
+
 ## [0.3.0] - 2026-12-13
 
 ### Added

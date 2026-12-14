@@ -75,6 +75,10 @@ invscode --help                   # Show all CLI options
 - Code folding via Tree-sitter AST, indentation, Markdown sections, and import blocks (`▾`/`▸` gutter icons, click to toggle).
 - Fast LSP-free navigation & completion: **Go to Definition** (`F12` / `Ctrl+Click`), **Find All References** (`Shift+F12`), **Document Outline** (`Alt+O`), **Workspace Symbols** (`Ctrl+T`), **Jump History** (`Alt+-` / `Alt+=`), and context-aware autocomplete (buffer words, AST/workspace symbols, keywords, plus HTML/CSS/JSX/TSX tags, attributes, properties & values).
 
+### Integrated Terminal
+- Persistent bottom **multi-tab PTY terminal panel** (`Ctrl+J`, `Ctrl+\``, or `Ctrl+K ; …`) running your `$SHELL` directly in the workspace root — keep dev servers, test watchers, and git/build commands running side-by-side with your code.
+- Mouse drag-resize on the panel header, maximize/restore toggle (`▲`/`▼`), mouse-wheel & `Shift+PageUp/PageDown` scrollback (5,000 lines), drag-to-select & copy (`Ctrl+Shift+C` / right-click), bracketed paste, and automatic color adaptation across TrueColor / 256 / 16 / monochrome terminals.
+
 ### Git Integration
 - Current branch in the status bar, file status badges (`M`/`A`/`U`/`D`) in the File Explorer, and live diff gutter (`▎`/`▾`) against `HEAD`.
 - Hunk navigation (`Alt+F5` / `Shift+Alt+F5`), interactive **Diff Preview** (`Alt+D` or click the diff gutter) with undoable **Revert Hunk** (`r`, reversible via `Ctrl+Z`).
@@ -101,6 +105,7 @@ invscode --help                   # Show all CLI options
 | Next / Previous Tab | `Ctrl+Tab` / `Ctrl+Shift+Tab` (`Alt+]` / `Alt+[`) |
 | Toggle / Focus File Explorer | `Ctrl+B` / `Ctrl+Shift+E` |
 | Split Right / Split Down / Close Split / Switch Pane | `Ctrl+\` (`Alt+V`) / `Alt+H` / `Alt+X` / `F6` |
+| Toggle / New Integrated Terminal Tab | `Ctrl+J` (`Ctrl+\``) / `Ctrl+Shift+\`` (`Ctrl+K ; …`) |
 | Color Theme Picker (Live Preview) | `Alt+T` |
 | Context Menu (Explorer, Editor & Tabs) | Right-Click, `Alt+M`, or `Shift+F10` |
 | Quit | `Ctrl+Q` |
@@ -177,6 +182,11 @@ exclude = []
 
 # Terminal colors: "auto", "truecolor", "256", "16", "none"
 color_mode = "auto"
+
+# Integrated Terminal
+terminal_shell = ""
+terminal_scrollback = 5000
+terminal_height_percent = 30
 ```
 
 ### Built-in Themes & Languages
