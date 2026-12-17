@@ -4,6 +4,21 @@ All notable changes to **invscode** are documented in this file.
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-17
+
+### Added
+- **Optional Zero-Config LSP Client & Workflows:** Lazy-started LSP support with automatic server discovery (`vtsls`, `tsgo`, `typescript-language-server`, `@vue/language-server`, `@angular/language-server`, `rust-analyzer`, `gopls`, `pyright`/`basedpyright`) plus `[lsp.servers]` overrides — delivering type-aware `.` completions, `.d.ts` resolution, atomic single-undo auto-imports, Vue SFC & Angular template multi-server routing, **Go to Definition** (`F12`), **Find All References** (`Shift+F12`), **Symbol Rename** (`F2` / `Ctrl+K n`) with `prepareRename` and multi-file `WorkspaceEdit`, **Quick Fix / Code Actions** (`Ctrl+.` / `Alt+.` / `Ctrl+K ?`), **Hover** (`Ctrl+K Ctrl+I`), live gutter diagnostics with `F8`/`Shift+F8` and **Problems Picker** (`Ctrl+Shift+M` / `Ctrl+K !`), **LSP Semantic Tokens**, and an auto-restart supervisor with status/log inspection.
+- **Smart Selection & Cursor Undo:** Expand/shrink semantic selection (`Shift+Alt+Right`/`Left`, `Ctrl+K >`/`<`) via LSP `textDocument/selectionRange`, Tree-sitter AST, and structural fallback — plus **Cursor Undo/Redo** (`Ctrl+U` / `Ctrl+K u`) to revert accidental cursor jumps or `Ctrl+D` steps without mutating text.
+- **Interactive Multi-Tabstop Snippets & Emmet:** Full `SnippetSession` with `Tab`/`Shift+Tab` tabstop navigation (`$1 → $2 → $0`), mirrored placeholders, choice stops, nested snippets, and Emmet expansion across HTML, JSX/TSX, Vue, and CSS.
+- **Side-by-Side Diff & Save-Conflict Diff:** Split side-by-side diff view (`Shift+Alt+D` / `Ctrl+K g s`) comparing `HEAD` vs. Working Copy with inline word/character highlights, hunk navigation, and undoable revert — plus `Compare with Disk` (`Ctrl+K g c`) for external save conflicts.
+- **Hot Exit Crash-Recovery Backups & Local History:** Atomic `.vsctmp` + rename backups for unsaved buffers and untitled scratchpads under `~/.config/invscode/backups/` with automatic crash/SSH-drop recovery and conflict detection, plus automatic deduplicated **Local History** snapshots on save (`Ctrl+K y`) with live unified diff preview and undoable restore.
+- **Bracket Pair Colorization & Sticky Scroll:** Depth-colored `()`, `{}`, `[]` matching brackets (TrueColor & 256-color) and clickable **Sticky Scroll** headers (`1..=5` pinned enclosing scopes at the top of the editor).
+- **Custom Themes (TOML & VS Code JSON Import):** Drop `.toml` or VS Code `.json` theme files into `~/.config/invscode/themes/` for automatic palette mapping, live preview in `Alt+T`, and reload without restarting.
+- **Integrated Terminal Links & Scrollback Search:** Hover-underlined clickable `file:line:col` links (`Ctrl+Click` / right-click → *Open Link*) for compiler, test, and Python/TS stacktraces, plus regex/case/word search (`Ctrl+F` / `Ctrl+K ; /`) across the 5,000-line terminal scrollback.
+- **Event-Based File Watcher:** Native `notify` (`FSEvents`/`inotify`) watcher with ~75 ms debouncing for instant background tab reloads, File Explorer/Git status refreshes, and LSP `workspace/didChangeWatchedFiles` notifications.
+- **Quality-of-Life & Performance Hardening:** Invisible **Unicode & Homoglyph Highlighting** (ZWSP, NBSP, BiDi overrides, Cyrillic/Greek confusables), automatic **`ripgrep` (`rg`) backend** for fast monorepo searches (`search_backend`), background Tree-sitter parsing for large files (`bg_parse_kb`), clickable status-bar Wrap and Language Mode picker, and zero-syscall render hot paths.
+- **User Documentation, In-App Shortcuts Modal & Manpage:** Added a searchable in-app **Keyboard Shortcuts Reference** (`Alt+K` / `Ctrl+K F1`), a bilingual **Astro Starlight** user documentation site (English & Deutsch) deployed to GitHub Pages (`https://peter-hecker.github.io/invscode/`), auto-generated reference tables & TrueColor SVG screenshots (`examples/docgen.rs`), and the `man invscode` manual page bundled in release tarballs and the Homebrew formula.
+
 ## [0.4.0] - 2026-12-14
 
 ### Added
