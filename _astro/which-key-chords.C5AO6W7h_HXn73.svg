@@ -1,0 +1,312 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 986 630" width="986" height="630" role="img" aria-label="invscode — Ctrl+K Which-Key Chord Menu">
+<defs>
+  <clipPath id="term-clip">
+    <rect x="0" y="0" width="100%" height="100%" rx="10" ry="10"/>
+  </clipPath>
+</defs>
+<style>
+  text {
+    font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Consolas, monospace;
+    font-size: 13.5px;
+    white-space: pre;
+  }
+  .title {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    font-size: 12px;
+    fill: #9da5b4;
+  }
+</style>
+<g clip-path="url(#term-clip)">
+  <rect x="0" y="0" width="986" height="630" fill="#1e1e1e"/>
+  <rect x="0" y="0" width="986" height="34" fill="#181a1f"/>
+  <circle cx="20" cy="17" r="5.5" fill="#ff5f56"/>
+  <circle cx="38" cy="17" r="5.5" fill="#ffbd2e"/>
+  <circle cx="56" cy="17" r="5.5" fill="#27c93f"/>
+  <text x="493.0" y="21" text-anchor="middle" class="title">invscode — Ctrl+K Which-Key Chord Menu</text>
+
+  <rect x="14.0" y="44.0" width="958.0" height="18.4" fill="#333333"/>
+  <rect x="14.0" y="62.0" width="235.6" height="18.4" fill="#252526"/>
+  <rect x="358.4" y="62.0" width="613.6" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="80.0" width="227.2" height="18.4" fill="#37373d"/>
+  <rect x="240.8" y="80.0" width="8.8" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="98.0" width="235.6" height="18.4" fill="#252526"/>
+  <rect x="963.2" y="98.0" width="8.8" height="18.4" fill="#2a2d2e"/>
+  <rect x="14.0" y="116.0" width="235.6" height="18.4" fill="#252526"/>
+  <rect x="963.2" y="116.0" width="8.8" height="18.4" fill="#2a2d2e"/>
+  <rect x="14.0" y="134.0" width="235.6" height="18.4" fill="#252526"/>
+  <rect x="963.2" y="134.0" width="8.8" height="18.4" fill="#2a2d2e"/>
+  <rect x="14.0" y="152.0" width="235.6" height="18.4" fill="#252526"/>
+  <rect x="963.2" y="152.0" width="8.8" height="18.4" fill="#2a2d2e"/>
+  <rect x="14.0" y="170.0" width="235.6" height="18.4" fill="#252526"/>
+  <rect x="963.2" y="170.0" width="8.8" height="18.4" fill="#2a2d2e"/>
+  <rect x="14.0" y="188.0" width="235.6" height="18.4" fill="#252526"/>
+  <rect x="963.2" y="188.0" width="8.8" height="18.4" fill="#2a2d2e"/>
+  <rect x="14.0" y="206.0" width="235.6" height="18.4" fill="#252526"/>
+  <rect x="963.2" y="206.0" width="8.8" height="18.4" fill="#2a2d2e"/>
+  <rect x="14.0" y="224.0" width="235.6" height="18.4" fill="#252526"/>
+  <rect x="963.2" y="224.0" width="8.8" height="18.4" fill="#2a2d2e"/>
+  <rect x="14.0" y="242.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="963.2" y="242.0" width="8.8" height="18.4" fill="#2a2d2e"/>
+  <rect x="14.0" y="260.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="963.2" y="260.0" width="8.8" height="18.4" fill="#2a2d2e"/>
+  <rect x="14.0" y="278.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="946.4" y="278.0" width="25.6" height="18.4" fill="#2a2d2e"/>
+  <rect x="14.0" y="296.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="963.2" y="296.0" width="8.8" height="18.4" fill="#2a2d2e"/>
+  <rect x="14.0" y="314.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="963.2" y="314.0" width="8.8" height="18.4" fill="#2a2d2e"/>
+  <rect x="14.0" y="332.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="963.2" y="332.0" width="8.8" height="18.4" fill="#2a2d2e"/>
+  <rect x="14.0" y="350.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="963.2" y="350.0" width="8.8" height="18.4" fill="#2a2d2e"/>
+  <rect x="14.0" y="368.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="386.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="404.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="422.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="440.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="458.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="476.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="494.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="512.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="530.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="548.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="566.0" width="34.0" height="18.4" fill="#252526"/>
+  <rect x="47.6" y="566.0" width="890.8" height="18.4" fill="#333333"/>
+  <rect x="938.0" y="566.0" width="8.8" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="584.0" width="932.8" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="602.0" width="958.0" height="18.4" fill="#007acc"/>
+  <text x="22.4" y="57.8" fill="#ffffff" font-weight="700">invscode-docgen-demo</text>
+  <text x="207.2" y="57.8" fill="#569cd6">⎇ main</text>
+  <text x="22.4" y="75.8" fill="#d4d4d4" font-weight="700">Files</text>
+  <text x="72.8" y="75.8" fill="#454545">│</text>
+  <text x="89.6" y="75.8" fill="#969696">⎇ SCM</text>
+  <text x="240.8" y="75.8" fill="#454545">│</text>
+  <text x="257.6" y="75.8" fill="#ffffff" font-weight="700">engine.rs</text>
+  <text x="341.6" y="75.8" fill="#969696">×</text>
+  <text x="358.4" y="75.8" fill="#6e6e6e">│</text>
+  <text x="22.4" y="93.8" fill="#e2c08d">▸ src</text>
+  <text x="224.0" y="93.8" fill="#e2c08d" font-weight="700">•</text>
+  <text x="240.8" y="93.8" fill="#454545">│</text>
+  <text x="257.6" y="93.8" fill="#969696">src</text>
+  <text x="291.2" y="93.8" fill="#6e6e6e">›</text>
+  <text x="308.0" y="93.8" fill="#969696">DocumentEngine</text>
+  <text x="434.0" y="93.8" fill="#6e6e6e">›</text>
+  <text x="450.8" y="93.8" fill="#dcdcaa">method</text>
+  <text x="509.6" y="93.8" fill="#dcdcaa" font-weight="700">new</text>
+  <text x="39.2" y="111.8" fill="#d4d4d4">Cargo.toml</text>
+  <text x="240.8" y="111.8" fill="#454545">│</text>
+  <text x="274.4" y="111.8" fill="#858585">1</text>
+  <text x="299.6" y="111.8" fill="#c586c0">use</text>
+  <text x="333.2" y="111.8" fill="#d4d4d4">std</text>
+  <text x="358.4" y="111.8" fill="#a8a8a8">::</text>
+  <text x="375.2" y="111.8" fill="#d4d4d4">collections</text>
+  <text x="467.6" y="111.8" fill="#a8a8a8">::</text>
+  <text x="484.4" y="111.8" fill="#dcdcaa">HashMap</text>
+  <text x="543.2" y="111.8" fill="#a8a8a8">;</text>
+  <text x="963.2" y="111.8" fill="#c6c6c6">┃</text>
+  <text x="39.2" y="129.8" fill="#d4d4d4">README.md</text>
+  <text x="240.8" y="129.8" fill="#454545">│</text>
+  <text x="274.4" y="129.8" fill="#858585">2</text>
+  <text x="963.2" y="129.8" fill="#c6c6c6">┃</text>
+  <text x="240.8" y="147.8" fill="#454545">│</text>
+  <text x="274.4" y="147.8" fill="#858585">3</text>
+  <text x="299.6" y="147.8" fill="#6a9955" font-style="italic">/// Core document engine managing syntax scopes, brackets, and search queries.</text>
+  <text x="963.2" y="147.8" fill="#c6c6c6">┃</text>
+  <text x="240.8" y="165.8" fill="#454545">│</text>
+  <text x="274.4" y="165.8" fill="#858585">4▾</text>
+  <text x="299.6" y="165.8" fill="#c586c0">pub struct</text>
+  <text x="392.0" y="165.8" fill="#4ec9b0">DocumentEngine</text>
+  <text x="518.0" y="165.8" fill="#ffd700">{</text>
+  <text x="963.2" y="165.8" fill="#c6c6c6">┃</text>
+  <text x="240.8" y="183.8" fill="#454545">│</text>
+  <text x="274.4" y="183.8" fill="#858585">5</text>
+  <text x="333.2" y="183.8" fill="#9cdcfe">buffers</text>
+  <text x="392.0" y="183.8" fill="#a8a8a8">:</text>
+  <text x="408.8" y="183.8" fill="#4ec9b0">HashMap</text>
+  <text x="467.6" y="183.8" fill="#a8a8a8">&lt;</text>
+  <text x="476.0" y="183.8" fill="#4ec9b0">usize</text>
+  <text x="518.0" y="183.8" fill="#a8a8a8">,</text>
+  <text x="534.8" y="183.8" fill="#4ec9b0">String</text>
+  <text x="585.2" y="183.8" fill="#a8a8a8">&gt;,</text>
+  <text x="963.2" y="183.8" fill="#c6c6c6">┃</text>
+  <text x="240.8" y="201.8" fill="#454545">│</text>
+  <text x="274.4" y="201.8" fill="#858585">6</text>
+  <text x="333.2" y="201.8" fill="#9cdcfe">sticky_scroll</text>
+  <text x="442.4" y="201.8" fill="#a8a8a8">:</text>
+  <text x="459.2" y="201.8" fill="#4ec9b0">bool</text>
+  <text x="492.8" y="201.8" fill="#a8a8a8">,</text>
+  <text x="963.2" y="201.8" fill="#569cd6">━</text>
+  <text x="240.8" y="219.8" fill="#454545">│</text>
+  <text x="274.4" y="219.8" fill="#858585">7</text>
+  <text x="333.2" y="219.8" fill="#9cdcfe">max_sticky_lines</text>
+  <text x="467.6" y="219.8" fill="#a8a8a8">:</text>
+  <text x="484.4" y="219.8" fill="#4ec9b0">usize</text>
+  <text x="526.4" y="219.8" fill="#a8a8a8">,</text>
+  <text x="963.2" y="219.8" fill="#c6c6c6">┃</text>
+  <text x="240.8" y="237.8" fill="#454545">│</text>
+  <text x="274.4" y="237.8" fill="#858585">8</text>
+  <text x="299.6" y="237.8" fill="#ffd700">}</text>
+  <text x="963.2" y="237.8" fill="#c6c6c6">┃</text>
+  <text x="39.2" y="255.8" fill="#007acc">┌─</text>
+  <text x="64.4" y="255.8" fill="#ffffff" font-weight="700">Ctrl+K — Which-Key</text>
+  <text x="224.0" y="255.8" fill="#007acc">─────────────────────────────────────────────────────────────────────────────────────┐</text>
+  <text x="963.2" y="255.8" fill="#c6c6c6">┃</text>
+  <text x="39.2" y="273.8" fill="#007acc">│</text>
+  <text x="56.0" y="273.8" fill="#c586c0" font-weight="700">Files &amp; Tabs</text>
+  <text x="350.0" y="273.8" fill="#c586c0" font-weight="700">Edit &amp; Fold</text>
+  <text x="644.0" y="273.8" fill="#c586c0" font-weight="700">View &amp; Search</text>
+  <text x="938.0" y="273.8" fill="#007acc">│</text>
+  <text x="963.2" y="273.8" fill="#c6c6c6">┃</text>
+  <text x="39.2" y="291.8" fill="#007acc">│</text>
+  <text x="56.0" y="291.8" fill="#dcdcaa" font-weight="700">k / ^K</text>
+  <text x="114.8" y="291.8" fill="#d4d4d4">Command Palette</text>
+  <text x="350.0" y="291.8" fill="#dcdcaa" font-weight="700">Space</text>
+  <text x="408.8" y="291.8" fill="#d4d4d4">Selection Mode (Mark)</text>
+  <text x="644.0" y="291.8" fill="#dcdcaa" font-weight="700">!</text>
+  <text x="702.8" y="291.8" fill="#d4d4d4">All Problems (Diagnostics)</text>
+  <text x="938.0" y="291.8" fill="#007acc">│</text>
+  <text x="963.2" y="291.8" fill="#c6c6c6">┃</text>
+  <text x="39.2" y="309.8" fill="#007acc">│</text>
+  <text x="56.0" y="309.8" fill="#dcdcaa" font-weight="700">o</text>
+  <text x="114.8" y="309.8" fill="#d4d4d4">Open Folder</text>
+  <text x="350.0" y="309.8" fill="#dcdcaa" font-weight="700">c</text>
+  <text x="408.8" y="309.8" fill="#d4d4d4">Toggle Comment</text>
+  <text x="644.0" y="309.8" fill="#dcdcaa" font-weight="700">e</text>
+  <text x="702.8" y="309.8" fill="#d4d4d4">Focus Explorer</text>
+  <text x="938.0" y="309.8" fill="#007acc">│</text>
+  <text x="963.2" y="309.8" fill="#c6c6c6">┃</text>
+  <text x="39.2" y="327.8" fill="#007acc">│</text>
+  <text x="56.0" y="327.8" fill="#dcdcaa" font-weight="700">q</text>
+  <text x="114.8" y="327.8" fill="#d4d4d4">Close Folder</text>
+  <text x="350.0" y="327.8" fill="#dcdcaa" font-weight="700">d</text>
+  <text x="408.8" y="327.8" fill="#d4d4d4">Delete Line</text>
+  <text x="644.0" y="327.8" fill="#dcdcaa" font-weight="700">t</text>
+  <text x="702.8" y="327.8" fill="#d4d4d4">Color Theme</text>
+  <text x="938.0" y="327.8" fill="#007acc">│</text>
+  <text x="963.2" y="327.8" fill="#c6c6c6">┃</text>
+  <text x="39.2" y="345.8" fill="#007acc">│</text>
+  <text x="56.0" y="345.8" fill="#dcdcaa" font-weight="700">s</text>
+  <text x="114.8" y="345.8" fill="#d4d4d4">Save As</text>
+  <text x="350.0" y="345.8" fill="#dcdcaa" font-weight="700">f</text>
+  <text x="408.8" y="345.8" fill="#d4d4d4">Format Document</text>
+  <text x="644.0" y="345.8" fill="#dcdcaa" font-weight="700">z</text>
+  <text x="702.8" y="345.8" fill="#d4d4d4">Toggle Word Wrap</text>
+  <text x="938.0" y="345.8" fill="#007acc">│</text>
+  <text x="963.2" y="345.8" fill="#c6c6c6">┃</text>
+  <text x="39.2" y="363.8" fill="#007acc">│</text>
+  <text x="56.0" y="363.8" fill="#dcdcaa" font-weight="700">a</text>
+  <text x="114.8" y="363.8" fill="#d4d4d4">Save All</text>
+  <text x="350.0" y="363.8" fill="#dcdcaa" font-weight="700">i / ^I</text>
+  <text x="408.8" y="363.8" fill="#d4d4d4">Show Hover / Type Info</text>
+  <text x="644.0" y="363.8" fill="#dcdcaa" font-weight="700">m</text>
+  <text x="702.8" y="363.8" fill="#d4d4d4">Column Select Mode</text>
+  <text x="938.0" y="363.8" fill="#007acc">│</text>
+  <text x="963.2" y="363.8" fill="#c6c6c6">┃</text>
+  <text x="39.2" y="381.8" fill="#007acc">│</text>
+  <text x="56.0" y="381.8" fill="#dcdcaa" font-weight="700">y</text>
+  <text x="114.8" y="381.8" fill="#d4d4d4">Local History</text>
+  <text x="350.0" y="381.8" fill="#dcdcaa" font-weight="700">n</text>
+  <text x="408.8" y="381.8" fill="#d4d4d4">Rename Symbol (LSP)</text>
+  <text x="644.0" y="381.8" fill="#dcdcaa" font-weight="700">b</text>
+  <text x="702.8" y="381.8" fill="#d4d4d4">Matching Bracket</text>
+  <text x="938.0" y="381.8" fill="#007acc">│</text>
+  <text x="963.2" y="381.8" fill="#454545">│</text>
+  <text x="39.2" y="399.8" fill="#007acc">│</text>
+  <text x="56.0" y="399.8" fill="#dcdcaa" font-weight="700">r</text>
+  <text x="114.8" y="399.8" fill="#d4d4d4">Reopen Closed Tab</text>
+  <text x="350.0" y="399.8" fill="#dcdcaa" font-weight="700">?</text>
+  <text x="408.8" y="399.8" fill="#d4d4d4">Quick Fix / Code Actions</text>
+  <text x="644.0" y="399.8" fill="#dcdcaa" font-weight="700">v / -</text>
+  <text x="702.8" y="399.8" fill="#d4d4d4">Split Right / Down</text>
+  <text x="938.0" y="399.8" fill="#007acc">│</text>
+  <text x="963.2" y="399.8" fill="#454545">│</text>
+  <text x="39.2" y="417.8" fill="#007acc">│</text>
+  <text x="56.0" y="417.8" fill="#dcdcaa" font-weight="700">w</text>
+  <text x="114.8" y="417.8" fill="#d4d4d4">Close Other Tabs</text>
+  <text x="350.0" y="417.8" fill="#dcdcaa" font-weight="700">l</text>
+  <text x="408.8" y="417.8" fill="#d4d4d4">Select All Occurrences</text>
+  <text x="644.0" y="417.8" fill="#dcdcaa" font-weight="700">x</text>
+  <text x="702.8" y="417.8" fill="#d4d4d4">Close Split</text>
+  <text x="938.0" y="417.8" fill="#007acc">│</text>
+  <text x="963.2" y="417.8" fill="#454545">│</text>
+  <text x="39.2" y="435.8" fill="#007acc">│</text>
+  <text x="56.0" y="435.8" fill="#dcdcaa" font-weight="700">← / ,</text>
+  <text x="114.8" y="435.8" fill="#d4d4d4">Previous Tab</text>
+  <text x="350.0" y="435.8" fill="#dcdcaa" font-weight="700" font-style="italic">&gt; / &lt;</text>
+  <text x="408.8" y="435.8" fill="#d4d4d4" font-style="italic">Expand / Shrink Selection</text>
+  <text x="644.0" y="435.8" fill="#dcdcaa" font-weight="700" font-style="italic">h</text>
+  <text x="702.8" y="435.8" fill="#d4d4d4" font-style="italic">Replace in Files</text>
+  <text x="938.0" y="435.8" fill="#007acc">│</text>
+  <text x="963.2" y="435.8" fill="#454545">│</text>
+  <text x="39.2" y="453.8" fill="#007acc">│</text>
+  <text x="56.0" y="453.8" fill="#dcdcaa" font-weight="700">→ / .</text>
+  <text x="114.8" y="453.8" fill="#d4d4d4">Next Tab</text>
+  <text x="350.0" y="453.8" fill="#dcdcaa" font-weight="700">u</text>
+  <text x="408.8" y="453.8" fill="#d4d4d4">Cursor Undo</text>
+  <text x="644.0" y="453.8" fill="#dcdcaa" font-weight="700">/</text>
+  <text x="702.8" y="453.8" fill="#d4d4d4">Find in Files</text>
+  <text x="938.0" y="453.8" fill="#007acc">│</text>
+  <text x="946.4" y="453.8" fill="#a8a8a8">&gt;</text>
+  <text x="963.2" y="453.8" fill="#454545">│</text>
+  <text x="39.2" y="471.8" fill="#007acc">│</text>
+  <text x="350.0" y="471.8" fill="#dcdcaa" font-weight="700">↑</text>
+  <text x="408.8" y="471.8" fill="#d4d4d4">Move Line Up</text>
+  <text x="644.0" y="471.8" fill="#dcdcaa" font-weight="700">g →</text>
+  <text x="702.8" y="471.8" fill="#4ec9b0" font-weight="700">+Git Menu…</text>
+  <text x="938.0" y="471.8" fill="#007acc">│</text>
+  <text x="963.2" y="471.8" fill="#454545">│</text>
+  <text x="39.2" y="489.8" fill="#007acc">│</text>
+  <text x="350.0" y="489.8" fill="#dcdcaa" font-weight="700">↓</text>
+  <text x="408.8" y="489.8" fill="#d4d4d4">Move Line Down</text>
+  <text x="644.0" y="489.8" fill="#dcdcaa" font-weight="700">; →</text>
+  <text x="702.8" y="489.8" fill="#4ec9b0" font-weight="700">+Terminal Menu…</text>
+  <text x="938.0" y="489.8" fill="#007acc">│</text>
+  <text x="963.2" y="489.8" fill="#454545">│</text>
+  <text x="39.2" y="507.8" fill="#007acc">│</text>
+  <text x="350.0" y="507.8" fill="#dcdcaa" font-weight="700">0</text>
+  <text x="408.8" y="507.8" fill="#d4d4d4">Fold All</text>
+  <text x="644.0" y="507.8" fill="#dcdcaa" font-weight="700">@ →</text>
+  <text x="702.8" y="507.8" fill="#4ec9b0" font-weight="700">+Agent Menu…</text>
+  <text x="938.0" y="507.8" fill="#007acc">│</text>
+  <text x="963.2" y="507.8" fill="#454545">│</text>
+  <text x="39.2" y="525.8" fill="#007acc">│</text>
+  <text x="350.0" y="525.8" fill="#dcdcaa" font-weight="700">j</text>
+  <text x="408.8" y="525.8" fill="#d4d4d4">Unfold All</text>
+  <text x="644.0" y="525.8" fill="#dcdcaa" font-weight="700">F1</text>
+  <text x="702.8" y="525.8" fill="#d4d4d4">Keyboard Shortcuts</text>
+  <text x="938.0" y="525.8" fill="#007acc">│</text>
+  <text x="963.2" y="525.8" fill="#454545">│</text>
+  <text x="39.2" y="543.8" fill="#007acc">│</text>
+  <text x="350.0" y="543.8" fill="#dcdcaa" font-weight="700">1 / 2</text>
+  <text x="408.8" y="543.8" fill="#d4d4d4">Fold / Unfold Region</text>
+  <text x="938.0" y="543.8" fill="#007acc">│</text>
+  <text x="963.2" y="543.8" fill="#454545">│</text>
+  <text x="39.2" y="561.8" fill="#007acc">│</text>
+  <text x="350.0" y="561.8" fill="#dcdcaa" font-weight="700">3</text>
+  <text x="408.8" y="561.8" fill="#d4d4d4">Toggle Fold</text>
+  <text x="938.0" y="561.8" fill="#007acc">│</text>
+  <text x="963.2" y="561.8" fill="#454545">│</text>
+  <text x="39.2" y="579.8" fill="#007acc">│</text>
+  <text x="56.0" y="579.8" fill="#6e6e6e">Press follow-up key (plain or Ctrl+key) · Esc to cancel</text>
+  <text x="938.0" y="579.8" fill="#007acc">│</text>
+  <text x="963.2" y="579.8" fill="#454545">│</text>
+  <text x="22.4" y="597.8" fill="#6e6e6e">a:</text>
+  <text x="39.2" y="597.8" fill="#007acc">└──────────────────────────────────────────────────────────────────────────────────────────────────────────┘</text>
+  <text x="963.2" y="597.8" fill="#454545">│</text>
+  <text x="22.4" y="615.8" fill="#ffffff" font-weight="700">⎇ main</text>
+  <text x="81.2" y="615.8" fill="#ffffff">│ src/engiLn 11, Col 9</text>
+  <text x="282.8" y="615.8" fill="#ffffff">|</text>
+  <text x="308.0" y="615.8" fill="#ffffff">Spaces: 4</text>
+  <text x="400.4" y="615.8" fill="#ffffff">|</text>
+  <text x="425.6" y="615.8" fill="#ffffff">Rust</text>
+  <text x="476.0" y="615.8" fill="#ffffff">|</text>
+  <text x="501.2" y="615.8" fill="#ffffff">LF</text>
+  <text x="534.8" y="615.8" fill="#ffffff">|</text>
+  <text x="560.0" y="615.8" fill="#ffffff">No Wrap</text>
+  <text x="635.6" y="615.8" fill="#ffffff">|</text>
+  <text x="660.8" y="615.8" fill="#ffffff">&gt;_</text>
+  <text x="694.4" y="615.8" fill="#ffffff">|</text>
+  <text x="719.6" y="615.8" fill="#ffffff">^P Open · ^K Chords · ^J Term</text>
+</g>
+<rect x="0.5" y="0.5" width="985" height="629" rx="10" ry="10" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>
