@@ -4,6 +4,74 @@ All notable changes to **invscode** are documented in this file.
 
 ## [Unreleased]
 
+## [0.10.0] - 2026-12-24
+
+A hardening release: the results of two code audits, with no new features. Updating is recommended, above all if you open repositories you did not write.
+
+### Security
+- **Workspace Trust and Restricted Mode are enforced everywhere.** In an untrusted folder nothing from the project is started: no Git, no language servers, no formatters, no project tasks, no Agent Tabs, no Copilot. This also holds for single files, files reached through symbolic links, and a trusted subfolder inside an untrusted repository. Revoking trust stops what is already running.
+- **Trust decisions are explicit and lasting.** The prompt shows the full path instead of the folder name; the filesystem root and the home directory cannot be trusted as a whole; declining trust is remembered, also below a trusted parent. Without a usable config directory nothing is trusted (it used to be everything).
+- **No programs from the opened project.** Relative `$PATH` entries such as `./node_modules/.bin` are ignored when the editor looks for `git`, `rg`, language servers and formatters.
+- **Web Reader:** remote pages cannot reach local files or internal addresses (loopback, link-local and private ranges, DNS rebinding, HTTPS downgrade), and control characters are removed from copied text.
+- **Language servers, Copilot and formatters:** their output is bounded in size and nesting, `workspace/applyEdit` only touches files inside a trusted workspace folder, file names can no longer be read as command-line options, and child processes are stopped together with their own children.
+- **Git:** `git clone` refuses the `ext::` transport, a cloned folder does not inherit trust, and worktree paths cannot be read as options.
+- **Control socket and stores:** the socket directory and the backup, history and trust stores are checked against symbolic links and path traversal.
+
+### Fixed
+**Your data**
+- Hot Exit backups of unsaved text are never deleted automatically. A damaged backup or history index is kept as `*.corrupt` instead of being overwritten, and a failing backup is reported.
+- A file with mixed line endings keeps them: one CRLF no longer converts the whole file. The line ending is the majority, and the status bar shows `Mixed`.
+- Short Windows-1252 files such as `„Spaß“` open correctly instead of as damaged UTF-8.
+- Saving asks before it loses something (Save As onto the same path, externally changed files, read-only files), and saves are flushed to the directory.
+- Replace All replaces every match (it stopped silently after 100,000), and Replace in Files no longer overwrites files that changed on disk.
+- Undo memory is capped at 256 MiB.
+- A paste goes only where the focus is, not into the active tab while the Explorer or Source Control has the focus.
+
+**Git**
+- Long-running operations (commit, pull, push, rebase, merge, stash, worktree and others) are no longer killed after 30–60 seconds; they show progress and can be cancelled.
+- Cancelling gives hooks time to clean up as well: once Git itself had exited, a hook still running its own cleanup was killed at once.
+- Fetch and push use your SSH configuration (`core.sshCommand`, custom keys, jump hosts).
+- A file named `*` is one file: paths are passed to Git literally.
+- Stash apply, pop and drop are refused when the stash list changed in the meantime.
+- Hunk staging and reverting are refused for files that are not plain UTF-8, and a diff side that cannot be read is no longer shown as empty.
+- Stage, unstage, discard and hunk actions no longer block the editor in large repositories.
+
+**Language servers**
+- A rename or code action across several files is applied completely or not at all, and closed files keep their encoding and line endings.
+- Positions are correct in files with a lone carriage return.
+- Code actions and completions close when the file was reloaded underneath them instead of editing at stale positions.
+- A server started through a wrapper script is stopped completely, and a server that never answers is no longer restarted forever.
+- When a server exits, the status message quotes what it wrote to stderr. The status bar shows the server's task and percentage, for example `LSP: rust-analyzer (Indexing 42%)`.
+
+**Responsiveness**
+- Large Markdown and HTML documents in the Reader are parsed in the background.
+- Completion and Expand Selection do a bounded amount of work per keystroke; bracket matching is linear.
+- Large files keep their colors while typing.
+- Hovering links in terminal and agent output no longer queries the file system on the UI thread.
+- Saving no longer scans the whole backup and history store.
+
+**Terminal and input**
+- `Shift+Click` reaches the editor in Ghostty, xterm and foot.
+- Focus reporting is enabled, so a drag released outside of the window ends.
+- Restart Terminal starts in the terminal's original directory.
+- Input for a program that is not reading waits in order (up to 256 KiB) instead of being dropped.
+- Started without a terminal on stdout, `invscode` exits with a message and status 2.
+- Copying more than 74 KiB over SSH without a system clipboard says that the text is only available inside the editor.
+- Requests from a nested `invscode` wait while a prompt or picker is open.
+
+**Other**
+- Run Test at Cursor with Vitest runs one file again.
+- Switching the theme recolors an open Reader at once.
+- Scroll to cursor accounts for the scrollbar column with word wrap.
+- Closing the active tab no longer leaves selection mode or signature help on the next tab.
+- The file watcher ignores the editor's own temporary files and does not follow symbolic links.
+
+### Changed
+- **Linux binaries need glibc 2.35 or newer** (Ubuntu 22.04, Debian 12, Fedora 36 and later). The 0.9.0 binaries needed glibc 2.38 and did not start on Ubuntu 22.04 or Debian 12.
+- **Smaller builds:** unused image decoders are gone from the binary, and the Cargo features `clipboard` and `web-reader` can be switched off for minimal builds.
+- **Quality:** `unsafe` is forbidden and `unwrap`/`expect` are denied in the editor's own code; 15 fuzz targets run every night; CI tests on Linux and macOS, also without default features; a release is refused when its tag does not match the version.
+- **Documentation site:** it is published with each release and no longer describes unreleased changes.
+
 ## [0.9.0] - 2026-12-23
 
 ### Security
