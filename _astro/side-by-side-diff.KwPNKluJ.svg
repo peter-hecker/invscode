@@ -1,0 +1,388 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 630" width="1020" height="630" role="img" aria-label="invscode — Side-by-Side Git Diff (HEAD ↔ Working Copy)">
+<defs>
+  <clipPath id="term-clip">
+    <rect x="0" y="0" width="100%" height="100%" rx="10" ry="10"/>
+  </clipPath>
+</defs>
+<style>
+  text {
+    font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Consolas, monospace;
+    font-size: 13.5px;
+    white-space: pre;
+  }
+  .title {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    font-size: 12px;
+    fill: #9da5b4;
+  }
+</style>
+<g clip-path="url(#term-clip)">
+  <rect x="0" y="0" width="1020" height="630" fill="#1e1e1e"/>
+  <rect x="0" y="0" width="1020" height="34" fill="#181a1f"/>
+  <circle cx="20" cy="17" r="5.5" fill="#ff5f56"/>
+  <circle cx="38" cy="17" r="5.5" fill="#ffbd2e"/>
+  <circle cx="56" cy="17" r="5.5" fill="#27c93f"/>
+  <text x="510.0" y="21" text-anchor="middle" class="title">invscode — Side-by-Side Git Diff (HEAD ↔ Working Copy)</text>
+
+  <rect x="14.0" y="44.0" width="991.6" height="18.4" fill="#333333"/>
+  <rect x="14.0" y="62.0" width="638.8" height="18.4" fill="#252526"/>
+  <rect x="652.4" y="62.0" width="25.6" height="18.4" fill="#2d2d2d"/>
+  <rect x="677.6" y="62.0" width="8.8" height="18.4" fill="#252526"/>
+  <rect x="686.0" y="62.0" width="25.6" height="18.4" fill="#2d2d2d"/>
+  <rect x="711.2" y="62.0" width="8.8" height="18.4" fill="#252526"/>
+  <rect x="719.6" y="62.0" width="84.4" height="18.4" fill="#2d2d2d"/>
+  <rect x="803.6" y="62.0" width="8.8" height="18.4" fill="#252526"/>
+  <rect x="812.0" y="62.0" width="59.2" height="18.4" fill="#2d2d2d"/>
+  <rect x="870.8" y="62.0" width="8.8" height="18.4" fill="#252526"/>
+  <rect x="879.2" y="62.0" width="84.4" height="18.4" fill="#2d2d2d"/>
+  <rect x="963.2" y="62.0" width="8.8" height="18.4" fill="#252526"/>
+  <rect x="971.6" y="62.0" width="25.6" height="18.4" fill="#2d2d2d"/>
+  <rect x="996.8" y="62.0" width="8.8" height="18.4" fill="#252526"/>
+  <rect x="14.0" y="80.0" width="991.6" height="18.4" fill="#2d2d2d"/>
+  <rect x="14.0" y="134.0" width="487.6" height="18.4" fill="#441e20"/>
+  <rect x="509.6" y="134.0" width="454.0" height="18.4" fill="#1e3a26"/>
+  <rect x="963.2" y="134.0" width="42.4" height="18.4" fill="#2d6038"/>
+  <rect x="14.0" y="206.0" width="487.6" height="18.4" fill="#242426"/>
+  <rect x="509.6" y="206.0" width="496.0" height="18.4" fill="#1e3a26"/>
+  <rect x="14.0" y="278.0" width="487.6" height="18.4" fill="#441e20"/>
+  <rect x="509.6" y="278.0" width="185.2" height="18.4" fill="#1e3a26"/>
+  <rect x="694.4" y="278.0" width="193.6" height="18.4" fill="#2d6038"/>
+  <rect x="887.6" y="278.0" width="118.0" height="18.4" fill="#1e3a26"/>
+  <rect x="14.0" y="332.0" width="286.0" height="18.4" fill="#441e20"/>
+  <rect x="299.6" y="332.0" width="42.4" height="18.4" fill="#732a2e"/>
+  <rect x="341.6" y="332.0" width="160.0" height="18.4" fill="#441e20"/>
+  <rect x="509.6" y="332.0" width="286.0" height="18.4" fill="#1e3a26"/>
+  <rect x="795.2" y="332.0" width="34.0" height="18.4" fill="#2d6038"/>
+  <rect x="828.8" y="332.0" width="176.8" height="18.4" fill="#1e3a26"/>
+  <rect x="14.0" y="350.0" width="487.6" height="18.4" fill="#242426"/>
+  <rect x="509.6" y="350.0" width="496.0" height="18.4" fill="#1e3a26"/>
+  <rect x="14.0" y="458.0" width="487.6" height="18.4" fill="#242426"/>
+  <rect x="509.6" y="458.0" width="496.0" height="18.4" fill="#1e3a26"/>
+  <rect x="14.0" y="476.0" width="487.6" height="18.4" fill="#242426"/>
+  <rect x="509.6" y="476.0" width="496.0" height="18.4" fill="#1e3a26"/>
+  <rect x="14.0" y="494.0" width="487.6" height="18.4" fill="#242426"/>
+  <rect x="509.6" y="494.0" width="496.0" height="18.4" fill="#1e3a26"/>
+  <rect x="14.0" y="566.0" width="487.6" height="18.4" fill="#441e20"/>
+  <rect x="509.6" y="566.0" width="244.0" height="18.4" fill="#1e3a26"/>
+  <rect x="753.2" y="566.0" width="185.2" height="18.4" fill="#2d6038"/>
+  <rect x="938.0" y="566.0" width="67.6" height="18.4" fill="#1e3a26"/>
+  <rect x="14.0" y="584.0" width="991.6" height="18.4" fill="#333333"/>
+  <rect x="14.0" y="602.0" width="991.6" height="18.4" fill="#007acc"/>
+  <text x="22.4" y="57.8" fill="#ffffff" font-weight="700">invscode-docgen-demo</text>
+  <text x="207.2" y="57.8" fill="#569cd6">⎇ main</text>
+  <text x="22.4" y="75.8" fill="#ffffff" font-weight="700">⇄ Diff (HEAD ↔ Working Copy) · engine.rs · +23 -7 · 1/9</text>
+  <text x="660.8" y="75.8" fill="#ffffff">↑</text>
+  <text x="694.4" y="75.8" fill="#ffffff">↓</text>
+  <text x="728.0" y="75.8" fill="#ffffff">r:Revert</text>
+  <text x="820.4" y="75.8" fill="#ffffff">c:Ctx</text>
+  <text x="887.6" y="75.8" fill="#ffffff">i:Inline</text>
+  <text x="980.0" y="75.8" fill="#ffffff">×</text>
+  <text x="22.4" y="93.8" fill="#c74e39" font-weight="700">-</text>
+  <text x="39.2" y="93.8" fill="#ffffff" font-weight="700">HEAD · engine.rs</text>
+  <text x="501.2" y="93.8" fill="#454545">│</text>
+  <text x="518.0" y="93.8" fill="#81b88b" font-weight="700">+</text>
+  <text x="534.8" y="93.8" fill="#ffffff" font-weight="700">Working Copy · engine.rs</text>
+  <text x="39.2" y="111.8" fill="#858585">1</text>
+  <text x="72.8" y="111.8" fill="#c586c0">use</text>
+  <text x="106.4" y="111.8" fill="#d4d4d4">std</text>
+  <text x="131.6" y="111.8" fill="#a8a8a8">::</text>
+  <text x="148.4" y="111.8" fill="#d4d4d4">collections</text>
+  <text x="240.8" y="111.8" fill="#a8a8a8">::</text>
+  <text x="257.6" y="111.8" fill="#dcdcaa">HashMap</text>
+  <text x="316.4" y="111.8" fill="#a8a8a8">;</text>
+  <text x="501.2" y="111.8" fill="#454545">│</text>
+  <text x="534.8" y="111.8" fill="#858585">1</text>
+  <text x="568.4" y="111.8" fill="#c586c0">use</text>
+  <text x="602.0" y="111.8" fill="#d4d4d4">std</text>
+  <text x="627.2" y="111.8" fill="#a8a8a8">::</text>
+  <text x="644.0" y="111.8" fill="#d4d4d4">collections</text>
+  <text x="736.4" y="111.8" fill="#a8a8a8">::</text>
+  <text x="753.2" y="111.8" fill="#dcdcaa">HashMap</text>
+  <text x="812.0" y="111.8" fill="#a8a8a8">;</text>
+  <text x="39.2" y="129.8" fill="#858585">2</text>
+  <text x="501.2" y="129.8" fill="#454545">│</text>
+  <text x="534.8" y="129.8" fill="#858585">2</text>
+  <text x="14.0" y="147.8" fill="#569cd6">▌</text>
+  <text x="39.2" y="147.8" fill="#c74e39">3</text>
+  <text x="56.0" y="147.8" fill="#c74e39" font-weight="700">-</text>
+  <text x="72.8" y="147.8" fill="#6a9955" font-style="italic">/// Core document engine managing syntax scopes and</text>
+  <text x="501.2" y="147.8" fill="#569cd6">│▌</text>
+  <text x="534.8" y="147.8" fill="#81b88b">3</text>
+  <text x="551.6" y="147.8" fill="#81b88b" font-weight="700">+</text>
+  <text x="568.4" y="147.8" fill="#6a9955" font-style="italic">/// Core document engine managing syntax scopes, bra</text>
+  <text x="39.2" y="165.8" fill="#858585">4</text>
+  <text x="72.8" y="165.8" fill="#c586c0">pub struct</text>
+  <text x="165.2" y="165.8" fill="#4ec9b0">DocumentEngine</text>
+  <text x="291.2" y="165.8" fill="#a8a8a8">{</text>
+  <text x="501.2" y="165.8" fill="#454545">│</text>
+  <text x="534.8" y="165.8" fill="#858585">4</text>
+  <text x="568.4" y="165.8" fill="#c586c0">pub struct</text>
+  <text x="660.8" y="165.8" fill="#4ec9b0">DocumentEngine</text>
+  <text x="786.8" y="165.8" fill="#a8a8a8">{</text>
+  <text x="39.2" y="183.8" fill="#858585">5</text>
+  <text x="106.4" y="183.8" fill="#9cdcfe">buffers</text>
+  <text x="165.2" y="183.8" fill="#a8a8a8">:</text>
+  <text x="182.0" y="183.8" fill="#4ec9b0">HashMap</text>
+  <text x="240.8" y="183.8" fill="#a8a8a8">&lt;</text>
+  <text x="249.2" y="183.8" fill="#4ec9b0">usize</text>
+  <text x="291.2" y="183.8" fill="#a8a8a8">,</text>
+  <text x="308.0" y="183.8" fill="#4ec9b0">String</text>
+  <text x="358.4" y="183.8" fill="#a8a8a8">&gt;,</text>
+  <text x="501.2" y="183.8" fill="#454545">│</text>
+  <text x="534.8" y="183.8" fill="#858585">5</text>
+  <text x="602.0" y="183.8" fill="#9cdcfe">buffers</text>
+  <text x="660.8" y="183.8" fill="#a8a8a8">:</text>
+  <text x="677.6" y="183.8" fill="#4ec9b0">HashMap</text>
+  <text x="736.4" y="183.8" fill="#a8a8a8">&lt;</text>
+  <text x="744.8" y="183.8" fill="#4ec9b0">usize</text>
+  <text x="786.8" y="183.8" fill="#a8a8a8">,</text>
+  <text x="803.6" y="183.8" fill="#4ec9b0">String</text>
+  <text x="854.0" y="183.8" fill="#a8a8a8">&gt;,</text>
+  <text x="39.2" y="201.8" fill="#858585">6</text>
+  <text x="106.4" y="201.8" fill="#9cdcfe">sticky_scroll</text>
+  <text x="215.6" y="201.8" fill="#a8a8a8">:</text>
+  <text x="232.4" y="201.8" fill="#4ec9b0">bool</text>
+  <text x="266.0" y="201.8" fill="#a8a8a8">,</text>
+  <text x="501.2" y="201.8" fill="#454545">│</text>
+  <text x="534.8" y="201.8" fill="#858585">6</text>
+  <text x="602.0" y="201.8" fill="#9cdcfe">sticky_scroll</text>
+  <text x="711.2" y="201.8" fill="#a8a8a8">:</text>
+  <text x="728.0" y="201.8" fill="#4ec9b0">bool</text>
+  <text x="761.6" y="201.8" fill="#a8a8a8">,</text>
+  <text x="72.8" y="219.8" fill="#404044">╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱</text>
+  <text x="501.2" y="219.8" fill="#454545">│</text>
+  <text x="534.8" y="219.8" fill="#81b88b">7</text>
+  <text x="551.6" y="219.8" fill="#81b88b" font-weight="700">+</text>
+  <text x="602.0" y="219.8" fill="#9cdcfe">max_sticky_lines</text>
+  <text x="736.4" y="219.8" fill="#a8a8a8">:</text>
+  <text x="753.2" y="219.8" fill="#4ec9b0">usize</text>
+  <text x="795.2" y="219.8" fill="#a8a8a8">,</text>
+  <text x="39.2" y="237.8" fill="#858585">7</text>
+  <text x="72.8" y="237.8" fill="#a8a8a8">}</text>
+  <text x="501.2" y="237.8" fill="#454545">│</text>
+  <text x="534.8" y="237.8" fill="#858585">8</text>
+  <text x="568.4" y="237.8" fill="#a8a8a8">}</text>
+  <text x="39.2" y="255.8" fill="#858585">8</text>
+  <text x="501.2" y="255.8" fill="#454545">│</text>
+  <text x="534.8" y="255.8" fill="#858585">9</text>
+  <text x="39.2" y="273.8" fill="#858585">9</text>
+  <text x="72.8" y="273.8" fill="#c586c0">impl</text>
+  <text x="114.8" y="273.8" fill="#4ec9b0">DocumentEngine</text>
+  <text x="240.8" y="273.8" fill="#a8a8a8">{</text>
+  <text x="501.2" y="273.8" fill="#454545">│</text>
+  <text x="526.4" y="273.8" fill="#858585">10</text>
+  <text x="568.4" y="273.8" fill="#c586c0">impl</text>
+  <text x="610.4" y="273.8" fill="#4ec9b0">DocumentEngine</text>
+  <text x="736.4" y="273.8" fill="#a8a8a8">{</text>
+  <text x="30.8" y="291.8" fill="#c74e39">10</text>
+  <text x="56.0" y="291.8" fill="#c74e39" font-weight="700">-</text>
+  <text x="106.4" y="291.8" fill="#c586c0">pub fn</text>
+  <text x="165.2" y="291.8" fill="#dcdcaa">new</text>
+  <text x="190.4" y="291.8" fill="#a8a8a8">()</text>
+  <text x="215.6" y="291.8" fill="#d4d4d4">-&gt;</text>
+  <text x="240.8" y="291.8" fill="#4ec9b0">Self</text>
+  <text x="282.8" y="291.8" fill="#a8a8a8">{</text>
+  <text x="501.2" y="291.8" fill="#454545">│</text>
+  <text x="526.4" y="291.8" fill="#81b88b">11</text>
+  <text x="551.6" y="291.8" fill="#81b88b" font-weight="700">+</text>
+  <text x="602.0" y="291.8" fill="#c586c0">pub fn</text>
+  <text x="660.8" y="291.8" fill="#dcdcaa">new</text>
+  <text x="686.0" y="291.8" fill="#a8a8a8">(</text>
+  <text x="694.4" y="291.8" fill="#569cd6">max_sticky_lines</text>
+  <text x="828.8" y="291.8" fill="#a8a8a8">:</text>
+  <text x="845.6" y="291.8" fill="#4ec9b0">usize</text>
+  <text x="887.6" y="291.8" fill="#a8a8a8">)</text>
+  <text x="904.4" y="291.8" fill="#d4d4d4">-&gt;</text>
+  <text x="929.6" y="291.8" fill="#4ec9b0">Self</text>
+  <text x="971.6" y="291.8" fill="#a8a8a8">{</text>
+  <text x="30.8" y="309.8" fill="#858585">11</text>
+  <text x="140.0" y="309.8" fill="#4ec9b0">Self</text>
+  <text x="182.0" y="309.8" fill="#a8a8a8">{</text>
+  <text x="501.2" y="309.8" fill="#454545">│</text>
+  <text x="526.4" y="309.8" fill="#858585">12</text>
+  <text x="635.6" y="309.8" fill="#4ec9b0">Self</text>
+  <text x="677.6" y="309.8" fill="#a8a8a8">{</text>
+  <text x="30.8" y="327.8" fill="#858585">12</text>
+  <text x="173.6" y="327.8" fill="#9cdcfe">buffers</text>
+  <text x="232.4" y="327.8" fill="#a8a8a8">:</text>
+  <text x="249.2" y="327.8" fill="#4ec9b0">HashMap</text>
+  <text x="308.0" y="327.8" fill="#a8a8a8">::</text>
+  <text x="324.8" y="327.8" fill="#dcdcaa">new</text>
+  <text x="350.0" y="327.8" fill="#a8a8a8">(),</text>
+  <text x="501.2" y="327.8" fill="#454545">│</text>
+  <text x="526.4" y="327.8" fill="#858585">13</text>
+  <text x="669.2" y="327.8" fill="#9cdcfe">buffers</text>
+  <text x="728.0" y="327.8" fill="#a8a8a8">:</text>
+  <text x="744.8" y="327.8" fill="#4ec9b0">HashMap</text>
+  <text x="803.6" y="327.8" fill="#a8a8a8">::</text>
+  <text x="820.4" y="327.8" fill="#dcdcaa">new</text>
+  <text x="845.6" y="327.8" fill="#a8a8a8">(),</text>
+  <text x="30.8" y="345.8" fill="#c74e39">13</text>
+  <text x="56.0" y="345.8" fill="#c74e39" font-weight="700">-</text>
+  <text x="173.6" y="345.8" fill="#9cdcfe">sticky_scroll</text>
+  <text x="282.8" y="345.8" fill="#a8a8a8">:</text>
+  <text x="299.6" y="345.8" fill="#4fc1ff">false</text>
+  <text x="341.6" y="345.8" fill="#a8a8a8">,</text>
+  <text x="501.2" y="345.8" fill="#454545">│</text>
+  <text x="526.4" y="345.8" fill="#81b88b">14</text>
+  <text x="551.6" y="345.8" fill="#81b88b" font-weight="700">+</text>
+  <text x="669.2" y="345.8" fill="#9cdcfe">sticky_scroll</text>
+  <text x="778.4" y="345.8" fill="#a8a8a8">:</text>
+  <text x="795.2" y="345.8" fill="#4fc1ff">true</text>
+  <text x="828.8" y="345.8" fill="#a8a8a8">,</text>
+  <text x="72.8" y="363.8" fill="#404044">╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱</text>
+  <text x="501.2" y="363.8" fill="#454545">│</text>
+  <text x="526.4" y="363.8" fill="#81b88b">15</text>
+  <text x="551.6" y="363.8" fill="#81b88b" font-weight="700">+</text>
+  <text x="669.2" y="363.8" fill="#9cdcfe">max_sticky_lines</text>
+  <text x="803.6" y="363.8" fill="#a8a8a8">:</text>
+  <text x="820.4" y="363.8" fill="#d4d4d4">max_sticky_lines</text>
+  <text x="954.8" y="363.8" fill="#a8a8a8">.</text>
+  <text x="963.2" y="363.8" fill="#dcdcaa">clamp</text>
+  <text x="30.8" y="381.8" fill="#858585">14</text>
+  <text x="140.0" y="381.8" fill="#a8a8a8">}</text>
+  <text x="501.2" y="381.8" fill="#454545">│</text>
+  <text x="526.4" y="381.8" fill="#858585">16</text>
+  <text x="635.6" y="381.8" fill="#a8a8a8">}</text>
+  <text x="30.8" y="399.8" fill="#858585">15</text>
+  <text x="106.4" y="399.8" fill="#a8a8a8">}</text>
+  <text x="501.2" y="399.8" fill="#454545">│</text>
+  <text x="526.4" y="399.8" fill="#858585">17</text>
+  <text x="602.0" y="399.8" fill="#a8a8a8">}</text>
+  <text x="30.8" y="417.8" fill="#858585">16</text>
+  <text x="501.2" y="417.8" fill="#454545">│</text>
+  <text x="526.4" y="417.8" fill="#858585">18</text>
+  <text x="30.8" y="435.8" fill="#858585">17</text>
+  <text x="106.4" y="435.8" fill="#6a9955" font-style="italic">/// Resolve active scope headers for the curren</text>
+  <text x="501.2" y="435.8" fill="#454545">│</text>
+  <text x="526.4" y="435.8" fill="#858585">19</text>
+  <text x="602.0" y="435.8" fill="#6a9955" font-style="italic">/// Resolve active scope headers for the current</text>
+  <text x="30.8" y="453.8" fill="#858585">18</text>
+  <text x="106.4" y="453.8" fill="#c586c0">pub fn</text>
+  <text x="165.2" y="453.8" fill="#dcdcaa">resolve_scopes</text>
+  <text x="282.8" y="453.8" fill="#a8a8a8">(</text>
+  <text x="291.2" y="453.8" fill="#d4d4d4">&amp;</text>
+  <text x="299.6" y="453.8" fill="#569cd6">self</text>
+  <text x="333.2" y="453.8" fill="#a8a8a8">,</text>
+  <text x="350.0" y="453.8" fill="#569cd6">doc_id</text>
+  <text x="400.4" y="453.8" fill="#a8a8a8">:</text>
+  <text x="417.2" y="453.8" fill="#4ec9b0">usize</text>
+  <text x="459.2" y="453.8" fill="#a8a8a8">,</text>
+  <text x="476.0" y="453.8" fill="#569cd6">top</text>
+  <text x="501.2" y="453.8" fill="#454545">│</text>
+  <text x="526.4" y="453.8" fill="#858585">20</text>
+  <text x="602.0" y="453.8" fill="#c586c0">pub fn</text>
+  <text x="660.8" y="453.8" fill="#dcdcaa">resolve_scopes</text>
+  <text x="778.4" y="453.8" fill="#a8a8a8">(</text>
+  <text x="786.8" y="453.8" fill="#d4d4d4">&amp;</text>
+  <text x="795.2" y="453.8" fill="#569cd6">self</text>
+  <text x="828.8" y="453.8" fill="#a8a8a8">,</text>
+  <text x="845.6" y="453.8" fill="#569cd6">doc_id</text>
+  <text x="896.0" y="453.8" fill="#a8a8a8">:</text>
+  <text x="912.8" y="453.8" fill="#4ec9b0">usize</text>
+  <text x="954.8" y="453.8" fill="#a8a8a8">,</text>
+  <text x="971.6" y="453.8" fill="#569cd6">top_</text>
+  <text x="72.8" y="471.8" fill="#404044">╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱</text>
+  <text x="501.2" y="471.8" fill="#454545">│</text>
+  <text x="526.4" y="471.8" fill="#81b88b">21</text>
+  <text x="551.6" y="471.8" fill="#81b88b" font-weight="700">+</text>
+  <text x="635.6" y="471.8" fill="#c586c0">if</text>
+  <text x="660.8" y="471.8" fill="#d4d4d4">!</text>
+  <text x="669.2" y="471.8" fill="#569cd6">self</text>
+  <text x="702.8" y="471.8" fill="#a8a8a8">.</text>
+  <text x="711.2" y="471.8" fill="#9cdcfe">sticky_scroll</text>
+  <text x="828.8" y="471.8" fill="#a8a8a8">{</text>
+  <text x="81.2" y="489.8" fill="#404044">╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱</text>
+  <text x="501.2" y="489.8" fill="#454545">│</text>
+  <text x="526.4" y="489.8" fill="#81b88b">22</text>
+  <text x="551.6" y="489.8" fill="#81b88b" font-weight="700">+</text>
+  <text x="669.2" y="489.8" fill="#c586c0">return</text>
+  <text x="728.0" y="489.8" fill="#4ec9b0">Vec</text>
+  <text x="753.2" y="489.8" fill="#a8a8a8">::</text>
+  <text x="770.0" y="489.8" fill="#dcdcaa">new</text>
+  <text x="795.2" y="489.8" fill="#a8a8a8">();</text>
+  <text x="72.8" y="507.8" fill="#404044">╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱ ╱</text>
+  <text x="501.2" y="507.8" fill="#454545">│</text>
+  <text x="526.4" y="507.8" fill="#81b88b">23</text>
+  <text x="551.6" y="507.8" fill="#81b88b" font-weight="700">+</text>
+  <text x="635.6" y="507.8" fill="#a8a8a8">}</text>
+  <text x="30.8" y="525.8" fill="#858585">19</text>
+  <text x="140.0" y="525.8" fill="#c586c0">let</text>
+  <text x="173.6" y="525.8" fill="#dcdcaa">Some</text>
+  <text x="207.2" y="525.8" fill="#a8a8a8">(</text>
+  <text x="215.6" y="525.8" fill="#d4d4d4">text</text>
+  <text x="249.2" y="525.8" fill="#a8a8a8">)</text>
+  <text x="266.0" y="525.8" fill="#d4d4d4">=</text>
+  <text x="282.8" y="525.8" fill="#569cd6">self</text>
+  <text x="316.4" y="525.8" fill="#a8a8a8">.</text>
+  <text x="324.8" y="525.8" fill="#9cdcfe">buffers</text>
+  <text x="383.6" y="525.8" fill="#a8a8a8">.</text>
+  <text x="392.0" y="525.8" fill="#dcdcaa">get</text>
+  <text x="417.2" y="525.8" fill="#a8a8a8">(</text>
+  <text x="425.6" y="525.8" fill="#d4d4d4">&amp;doc_id</text>
+  <text x="484.4" y="525.8" fill="#a8a8a8">)</text>
+  <text x="501.2" y="525.8" fill="#454545">│</text>
+  <text x="526.4" y="525.8" fill="#858585">24</text>
+  <text x="635.6" y="525.8" fill="#c586c0">let</text>
+  <text x="669.2" y="525.8" fill="#dcdcaa">Some</text>
+  <text x="702.8" y="525.8" fill="#a8a8a8">(</text>
+  <text x="711.2" y="525.8" fill="#d4d4d4">text</text>
+  <text x="744.8" y="525.8" fill="#a8a8a8">)</text>
+  <text x="761.6" y="525.8" fill="#d4d4d4">=</text>
+  <text x="778.4" y="525.8" fill="#569cd6">self</text>
+  <text x="812.0" y="525.8" fill="#a8a8a8">.</text>
+  <text x="820.4" y="525.8" fill="#9cdcfe">buffers</text>
+  <text x="879.2" y="525.8" fill="#a8a8a8">.</text>
+  <text x="887.6" y="525.8" fill="#dcdcaa">get</text>
+  <text x="912.8" y="525.8" fill="#a8a8a8">(</text>
+  <text x="921.2" y="525.8" fill="#d4d4d4">&amp;doc_id</text>
+  <text x="980.0" y="525.8" fill="#a8a8a8">)</text>
+  <text x="996.8" y="525.8" fill="#c586c0">e</text>
+  <text x="30.8" y="543.8" fill="#858585">20</text>
+  <text x="173.6" y="543.8" fill="#c586c0">return</text>
+  <text x="232.4" y="543.8" fill="#4ec9b0">Vec</text>
+  <text x="257.6" y="543.8" fill="#a8a8a8">::</text>
+  <text x="274.4" y="543.8" fill="#dcdcaa">new</text>
+  <text x="299.6" y="543.8" fill="#a8a8a8">();</text>
+  <text x="501.2" y="543.8" fill="#454545">│</text>
+  <text x="526.4" y="543.8" fill="#858585">25</text>
+  <text x="669.2" y="543.8" fill="#c586c0">return</text>
+  <text x="728.0" y="543.8" fill="#4ec9b0">Vec</text>
+  <text x="753.2" y="543.8" fill="#a8a8a8">::</text>
+  <text x="770.0" y="543.8" fill="#dcdcaa">new</text>
+  <text x="795.2" y="543.8" fill="#a8a8a8">();</text>
+  <text x="30.8" y="561.8" fill="#858585">21</text>
+  <text x="140.0" y="561.8" fill="#a8a8a8">};</text>
+  <text x="501.2" y="561.8" fill="#454545">│</text>
+  <text x="526.4" y="561.8" fill="#858585">26</text>
+  <text x="635.6" y="561.8" fill="#a8a8a8">};</text>
+  <text x="30.8" y="579.8" fill="#c74e39">22</text>
+  <text x="56.0" y="579.8" fill="#c74e39" font-weight="700">-</text>
+  <text x="140.0" y="579.8" fill="#c586c0">let mut</text>
+  <text x="207.2" y="579.8" fill="#d4d4d4">scopes =</text>
+  <text x="282.8" y="579.8" fill="#4ec9b0">Vec</text>
+  <text x="308.0" y="579.8" fill="#a8a8a8">::</text>
+  <text x="324.8" y="579.8" fill="#dcdcaa">new</text>
+  <text x="350.0" y="579.8" fill="#a8a8a8">();</text>
+  <text x="501.2" y="579.8" fill="#454545">│</text>
+  <text x="526.4" y="579.8" fill="#81b88b">27</text>
+  <text x="551.6" y="579.8" fill="#81b88b" font-weight="700">+</text>
+  <text x="635.6" y="579.8" fill="#c586c0">let mut</text>
+  <text x="702.8" y="579.8" fill="#d4d4d4">scopes</text>
+  <text x="753.2" y="579.8" fill="#a8a8a8">:</text>
+  <text x="770.0" y="579.8" fill="#4ec9b0">Vec</text>
+  <text x="795.2" y="579.8" fill="#a8a8a8">&lt;(</text>
+  <text x="812.0" y="579.8" fill="#4ec9b0">usize</text>
+  <text x="854.0" y="579.8" fill="#a8a8a8">,</text>
+  <text x="870.8" y="579.8" fill="#4ec9b0">String</text>
+  <text x="921.2" y="579.8" fill="#a8a8a8">)&gt;</text>
+  <text x="946.4" y="579.8" fill="#d4d4d4">=</text>
+  <text x="963.2" y="579.8" fill="#4ec9b0">Vec</text>
+  <text x="988.4" y="579.8" fill="#a8a8a8">::</text>
+  <text x="22.4" y="597.8" fill="#6e6e6e">n/p: Hunk · r: Revert · u: Context · i: Inline/Split · Enter: Jump · Esc/q: Close</text>
+  <text x="22.4" y="615.8" fill="#ffffff" font-weight="700">⎇ main</text>
+  <text x="81.2" y="615.8" fill="#ffffff">│ src/engine.rs</text>
+  <text x="240.8" y="615.8" fill="#ffffff">Ln 1, Col 1 │ Spaces: 4 │ Rust │ UTF-8 │ LF │ No Wrap │ &gt;_ │ ^P Open · ^K Chords · ^J Term</text>
+</g>
+<rect x="0.5" y="0.5" width="1019" height="629" rx="10" ry="10" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>
