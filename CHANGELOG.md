@@ -4,6 +4,38 @@ All notable changes to **invscode** are documented in this file.
 
 ## [Unreleased]
 
+## [0.12.0] - 2026-12-29
+
+### Added
+- **`Ctrl+K )` triggers suggestions.** Trigger Suggest (Autocomplete) had only `Ctrl+Space`, which macOS often keeps for switching the input source, and `Alt+/`, which cannot be typed on a German Mac keyboard. It is now in the Code (LSP) group of the `Ctrl+K` menu, next to `(` for parameter hints.
+- **Opening tags are closed automatically.** In HTML, Vue, JSX and TSX, typing the `>` of an opening tag inserts its closing tag behind the cursor, `</>` for a JSX fragment, as an undo step of its own. Self-closing and void tags, arrows, comparisons and generics are left alone, and so is a tag whose closing tag is already there. `auto_close_tags = false` switches it off.
+- **The Command Palette shows the `Ctrl+K` chord of every command.** It printed only the direct shortcut, so 46 commands showed an `Alt` key that a German Mac keyboard cannot type, or no key at all, while the shortcut overview named their chord. Both now show the same keys.
+- **`Ctrl+K (` steps through the overloads of an open parameter hint.** `Ctrl+↑/↓` belongs to Mission Control on macOS and `Alt+]/[` needs `Option` on a German keyboard.
+- **Option-free keys in the Git dialogs.** `Ctrl+T` pushes all tags (next to `Alt+A`), and `j` confirms in the branch, tag, worktree and stash dialogs as it does everywhere else. The hint lines name the `Ctrl` keys (`Ctrl+R` Rename, `Ctrl+E` Merge, `Ctrl+P` Push, `Ctrl+Y` Copy) instead of their `Alt` twins.
+- **`Ctrl+K` chords work in the terminal and in agent tabs.** A focused terminal or agent tab passed `Ctrl+K` to the running program, so no chord worked there, and from an agent tab the terminal panel could only be toggled with `` Ctrl+` ``, a dead key on a German Mac keyboard (`Ctrl+J` is a newline for the agent). `Ctrl+K` now opens the chord menu there too (`Ctrl+K ; t` toggles the terminal, `Ctrl+K & r` restarts the agent), and **`Ctrl+K Ctrl+K` sends `Ctrl+K` to the program**; the Command Palette is `Ctrl+K k` or `F1` there. The new option `pty_chords = false` passes `Ctrl+K` straight through as before.
+- **`x` closes a terminal or an agent tab whose process has exited.** The hint under the output offered only a click on the tab's `×` for closing; it names `x` now. While the process runs, `x` is typed into it as before.
+- **The shortcut overview (`Alt+K`, `Ctrl+K F1`) lists every key.** It showed only the commands of the Command Palette. Keys of the keymap without a command (Copy, Cut, Paste, Find Next, word and selection movement) and the keys that an agent tab or the terminal panel handles itself (`F4`, `F6`, `Ctrl+Shift+C/V`, …) are listed now, and the shortcut reference has a section for the latter with what each terminal delivers.
+- **Reader history without `Option`.** `Ctrl+K % b` / `f` go back and forward, `Ctrl+K % r` reloads and `Ctrl+K % m` toggles the HTML reader mode. `Option+Left` / `Option+Right` of Terminal.app (sent as `ESC b` / `ESC f`) step the history too.
+- **`Ctrl+K _ c/w/r` works in every search field**, not only in the editor's find bar; the `_` stays optional in Find in Files and in the terminal, agent and reader search.
+
+### Changed
+- **`Ctrl+A` selects all in the commit message box**, as in every other text field. Amend moved to `Ctrl+D` there (`a` in the file list is unchanged).
+
+### Fixed
+- **Key hints that named the wrong key or one that needs `Option`.** Toggle Terminal is shown as `Ctrl+K ; t` instead of the dead key `` Ctrl+K ` ``, the agent menu as `Ctrl+K &` instead of `@`, conflict navigation as `4` / `5` instead of `[` / `]`. `Ctrl+K ^I` is gone from the hover entry (a terminal sends `Tab` for it), `F2` from the title of Find in Files, and the Git log names `Ctrl+F` for the scope. Local History and Terminal Find show their chords.
+- **Context menus take their keys from the keymap.** The keys were written into each menu by hand and named `Ctrl+\`, `⌥D` or `⇧⌥F`, which a German Mac keyboard cannot type or Terminal.app does not send. A menu now shows a key that arrives in every terminal, else the `Ctrl+K` chord of the command; the menus of agent tabs and the terminal show the keys that work there, and no longer a `Ctrl+K` chord that goes to the running program.
+- **Search hints name what the field knows.** `Ctrl+K` in the Reader's find bar names Match Case only, and the hint next to the replace field of the find bar says `Enter: Replace` only while the cursor is in that field.
+- **Key hints are written one way and translated.** The status bar hints of agent tabs, reader tabs and the editor, the title of the parameter hint and the scroll keys of the hover popup (which now names `PgUp/PgDn`) come from the translations. Hints say `Ctrl+` instead of `^` or `Strg+`, the German ones `Bild↑↓` and `Entf`. The Flash Jump badge names `Ctrl+K '` / `Ctrl+K "` next to `Alt+J`, and the Reader's loading and error hints name `Backspace` for Back instead of `Alt+Left`.
+- **The diff footers name `c` for collapsing unchanged lines in every mode.** Some said `u`, which unstages a hunk in the staged view.
+- **The German shortcut overview and shortcut reference have German descriptions.**
+- **The terminal compatibility guide has a section for a MacBook with a German keyboard** (`Alt` + symbol keys, `Fn` keys, `Ctrl+Shift+C/V`, flow control over SSH).
+- **The Reader's table of contents is documented with the keys that open it** (`t`, `Alt+O`, `Ctrl+K 9`); `Ctrl+Shift+O` opens a folder there as everywhere.
+- **Comparing two files no longer offers "Back to Log"** in its footer.
+- **The shortcut compatibility table** marks `Ctrl+Space` and `Ctrl+Arrows` as taken by macOS in Kitty-protocol terminals too, `Ctrl+Shift+Space` as the same code as `Ctrl+Space` in legacy terminals, and `Ctrl+.` / `Ctrl+#` as not transmitted there.
+- **An accepted Copilot suggestion no longer repeats the text behind the cursor.** With an auto-closed `</p>`, `)` or `;` after the cursor, a suggestion that ends with the same text wrote it a second time (`</p></p>`). The suggestion is now shown and inserted without that end.
+- **`</` suggests the closing tag in JSX/TSX while a language server is active.** The request went to the server alone, and a TypeScript server answers it with nothing, so the popup never opened. The local closing-tag completion answers there now, and it knows JSX fragments (`</>`).
+- **A tag that is already closed is no longer offered after `</`.** The suggestions looked only at the text before the cursor.
+
 ## [0.11.0] - 2026-12-28
 
 ### Security
